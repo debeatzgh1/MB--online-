@@ -642,7 +642,7 @@ lazySections.forEach(section => {
             overflow-x: hidden;
         }
 
-        /* --- GLOBAL TOP BANNER SYSTEM --- */
+        /* --- GLOBAL BOTTOM BANNER SYSTEM --- */
         .master-banner-container {
             position: fixed;
             bottom: 15px;
@@ -657,7 +657,7 @@ lazySections.forEach(section => {
 
         .floating-banner {
             width: 350px;
-            height: 52px;
+            height: 42px;
             background: var(--glass);
             backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.1);
@@ -742,7 +742,7 @@ lazySections.forEach(section => {
         /* --- SMART TOGGLE DOCK --- */
         .mode-dock {
             position: fixed;
-            bottom: 20px;
+            top: 20px;
             left: 50%;
             transform: translateX(-50%);
             background: var(--glass);
@@ -1376,7 +1376,7 @@ document.getElementById("dbz-full").onclick = ()=>{
         #floating-trigger {
             position: fixed;
             right: 20px;
-            top: 20px; /* Positioned at top */
+            top: 30px; /* Positioned at top */
             width: 50px;
             height: 50px;
             background: var(--accent-glow);
