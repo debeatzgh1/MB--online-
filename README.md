@@ -169,8 +169,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0f172a">
-<meta name="description" content="Debeatzgh Digital Hub — business tools, AI resources, productivity guides and digital products.">
-<title>Debeatzgh | Digital Hub</title>
+<meta name="description" content="Tech and AI Digital Hub — business tools, AI resources, productivity guides and digital products.">
+<title>AI | Digital Hub</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -185,9 +185,9 @@
 <body>
 <header class="topbar">
  <div class="wrap nav">
-  <a class="brand" href="#home"><span class="brand-mark"><span>DBZ</span></span><span>Debeatzgh <span style="color:#60a5fa">Digital Hub</span></span></a>
+  <a class="brand" href="#home"><span class="brand-mark"><span>DBZ</span></span><span>Productivity <span style="color:#60a5fa">Digital Hub</span></span></a>
   <nav class="navlinks" aria-label="Main navigation"><a href="#resources">Resources</a><a href="#tools">Business tools</a><a href="#faq">FAQ</a><a href="#blog">Blog</a></nav>
-  <a class="nav-cta" href="#resources">Explore hub ↗</a>
+  <a class="nav-cta" href="#resources">Explore ↗</a>
  </div>
 </header>
 <main id="home">
@@ -256,7 +256,7 @@
 (()=> {
  const destinations={
   tech:{title:"Tech & AI Hub",url:"https://debeatzgh1.github.io/Tech-and-AI-Hub/"},
-  shop:{title:"SocialCreator Digital Shop",url:"https://www.socialcreator.com/techshop/?s=322742"},
+  shop:{title:" Digital Shop",url:"https://www.socialcreator.com/techshop/?s=322742"},
   blog:{title:"My Brands Online",url:"https://mybrandsonline.blogspot.com/"}
  };
  const modal=document.getElementById('previewModal'),frame=document.getElementById('previewFrame'),title=document.getElementById('modalTitle');
